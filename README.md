@@ -1,6 +1,6 @@
 ### Hi, I'm Mory 👋
 
-Art director and motion designer in Toronto. I make **3D, motion and AI films** for brands, and I build my own **free tools with AI** along the way.
+**Art Director, Motion Designer & AI Creative Technologist** in Toronto. I make **3D, motion and AI films** for brands, and I build my own **free tools with AI** along the way.
 
 - 🎬 Portfolio: **[moremory.com](https://moremory.com)**
 - 🛠 Latest tool: **[Seen](https://github.com/Moremory/seen)**, free read receipts for Gmail. Know when your emails are opened and which links get clicked.
